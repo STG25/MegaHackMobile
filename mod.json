@@ -1,0 +1,11 @@
+{
+    "geode": "v6.2.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "sudharsan.megahackmobile",
+    "name": "MegaHack Mobile",
+    "version": "0.2.0",
+    "developer": "Sudharsan",
+    "description": "Independent Android Geometry Dash mod with an in-game mobile menu, noclip toggle, and speed control."
+}
